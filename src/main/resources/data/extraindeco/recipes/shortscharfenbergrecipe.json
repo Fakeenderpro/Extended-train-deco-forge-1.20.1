@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "extraindeco:scharfenbergcoupler"
+  },
+  "result": "extraindeco:shortscharfenbergcoupler",
+  "count": 1
+}

@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="extraindeco"
+version="${mod_version}"
+displayName="extended train deco 1.20.1"
+description="Adding various decoration to create trains and stations"
+logoFile="logo.png"
+authors="Fake_enderpro, Kconlac"
+
+[[dependencies.extraindeco]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.extraindeco]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.extraindeco]]
+modId="create"
+mandatory=true
+versionRange="[6.0.6,)"
+ordering="AFTER"
+side="BOTH"

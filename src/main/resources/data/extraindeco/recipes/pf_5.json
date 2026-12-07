@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "extraindeco:platformsignbase"
+  },
+  "result": "extraindeco:platformsign_6",
+  "count": 1
+}
